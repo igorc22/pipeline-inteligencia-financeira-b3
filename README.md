@@ -157,7 +157,7 @@ O Banco Central não pede chave. A busca no Google pelo Gemini só funciona com 
 ## Testes
 
 ```bash
-make test    # 390 testes, tudo mockado, ~23 s
+make test    # 433 testes, tudo mockado, ~26 s
 ```
 
 A rede fica bloqueada nos testes pelo `pytest-socket`: um mock esquecido reprova o teste em vez de chamar uma API paga.
